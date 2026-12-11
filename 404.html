@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 | Lithos Massage</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#f1f0ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1c1e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+
+  <!-- Structured data for search engines (business details, hours, areas and prices). Keep prices and areas in sync with the page. -->
+
+  <!-- 1. THEME INIT: runs before first paint to avoid a flash. Saved choice wins, otherwise follow the OS. -->
+  <script>
+    (function () {
+      var dark;
+      try {
+        var saved = localStorage.getItem('theme');
+        dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      } catch (e) {
+        dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      }
+      document.documentElement.classList.toggle('dark', dark);
+    })();
+  </script>
+
+  <style>
+    html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    /* Soft spotlight at the top, stronger in dark mode */
+    .glow {
+      background: radial-gradient(ellipse 45% 100% at 50% 0%, rgba(120,130,150,.22), transparent 70%);
+    }
+    .light-glow {
+      /* Spotlight in light mode: a bright white core with a soft cool-slate halo around it */
+      background:
+        radial-gradient(ellipse 38% 85% at 50% 0%, rgba(255,255,255,.95), rgba(255,255,255,0) 100%),
+        radial-gradient(ellipse 62% 110% at 50% 0%, rgba(27,28,30,.16), rgba(27,28,30,0) 78%);
+    }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body class="min-h-screen bg-bone font-sans text-ink antialiased dark:bg-night dark:text-paper">
+<main class="mx-auto flex min-h-screen max-w-md flex-col items-center justify-center px-6 text-center">
+  <svg class="h-[44px] w-auto stroke-[#1B1C1E] dark:stroke-[#F1F0EC]" viewBox="-4 -4 228 178" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M70 14C120 2 182 18 204 62C222 100 198 146 146 156C96 166 30 154 14 112C0 74 26 26 70 14Z" fill="none" stroke-width="9" stroke-linejoin="round"/><path d="M70 14C92 30 96 52 84 70C72 88 50 100 52 120C54 142 100 152 138 142C174 134 204 120 210 91" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <p class="mt-8 font-logo text-[14px] tracking-[0.12em]">LITHOS MASSAGE</p>
+  <h1 class="mt-10 text-xl font-medium">Η σελίδα δεν βρέθηκε</h1>
+  <p class="mt-2 text-sm text-ink/70 dark:text-paper/70">Page not found</p>
+  <p class="mt-8 text-sm"><a class="underline underline-offset-4" href="/">Αρχική</a> &nbsp;·&nbsp; <a class="underline underline-offset-4" href="/en/">Home (EN)</a></p>
+</main></body></html>

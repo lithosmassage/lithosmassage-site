@@ -12,4 +12,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/"/>
   </url>
+  <url>
+    <loc>https://lithosmassage.gr/events/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/events/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/events/"/>
+  </url>
+  <url>
+    <loc>https://lithosmassage.gr/en/events/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/events/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/events/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/events/"/>
+  </url>
+  <url>
+    <loc>https://lithosmassage.gr/couples/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/couples/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/couples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/couples/"/>
+  </url>
+  <url>
+    <loc>https://lithosmassage.gr/en/couples/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/couples/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/couples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/couples/"/>
+  </url>
+  <url>
+    <loc>https://lithosmassage.gr/four-hands/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/four-hands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/four-hands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/four-hands/"/>
+  </url>
+  <url>
+    <loc>https://lithosmassage.gr/en/four-hands/</loc>
+    <xhtml:link rel="alternate" hreflang="el" href="https://lithosmassage.gr/four-hands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lithosmassage.gr/en/four-hands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lithosmassage.gr/four-hands/"/>
+  </url>
 </urlset>
